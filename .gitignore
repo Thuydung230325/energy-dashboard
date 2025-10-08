@@ -1,0 +1,19 @@
+# VS Code & IDE
+.vscode/
+*.code-workspace
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# System/others
+.DS_Store
+*.log
+node_modules/
+
+# CSV: chỉ giữ CSV trong thư mục data/
+*.csv
+!data/*.csv
